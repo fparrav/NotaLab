@@ -1,0 +1,45 @@
+{
+  "configurations" : [
+    {
+      "id" : "B8G9F0E7-C6D5-5B4C-AF9G-8E7D6C5B4F3G",
+      "name" : "Integration Configuration",
+      "options" : {
+        "maximumTestExecutionTimeAllowance" : 300,
+        "testTimeoutsEnabled" : true
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:NotaLab.xcodeproj",
+          "identifier" : "NotaLab",
+          "name" : "NotaLab"
+        }
+      ]
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:NotaLab.xcodeproj",
+      "identifier" : "NotaLab",
+      "name" : "NotaLab"
+    },
+    "testTimeoutsEnabled" : true,
+    "maximumTestExecutionTimeAllowance" : 180
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:NotaLab.xcodeproj",
+        "identifier" : "NotaLabTests",
+        "name" : "NotaLabTests"
+      },
+      "skippedTests" : [
+        "NotaCalculadoraTests",
+        "ConfigurationProfileTests",
+        "ValidationTests"
+      ]
+    }
+  ],
+  "version" : 1
+}

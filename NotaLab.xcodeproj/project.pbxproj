@@ -1,0 +1,637 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		551767A52E57785F00A5C1E7 /* ScaleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 551767A42E57785F00A5C1E7 /* ScaleView.swift */; };
+		8123456789ABCDEF0123457E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123456789ABCDEF01234573 /* ContentView.swift */; };
+		8123456789ABCDEF0123457F /* NotaLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123456789ABCDEF01234576 /* NotaLabApp.swift */; };
+		8123456789ABCDEF01234580 /* NotaCalculadora.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8123456789ABCDEF01234577 /* NotaCalculadora.swift */; };
+		8123456789ABCDEF01234583 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8123456789ABCDEF01234575 /* LaunchScreen.storyboard */; };
+		8123456789ABCDEF01234584 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8123456789ABCDEF01234579 /* Assets.xcassets */; };
+		"9F4A2240-7DA0-4690-B1EF-40D274169FCF" /* ModernUIComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = "A7C8A048-A7E0-4D5D-95C7-6FEEB1097410" /* ModernUIComponents.swift */; };
+		"ADC22FF0-6536-40E8-B44F-AF45A2E926EA" /* ProfileManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = "AAC1F54C-7E4A-40B7-9353-C56315B4D086" /* ProfileManager.swift */; };
+		"B8A285F0-D769-45AF-A384-4AC5AE79B0B3" /* ProfileManagementViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = "C85C4DA7-CE69-4222-9156-A258F0B5C4A6" /* ProfileManagementViews.swift */; };
+		"ONBOARD02-D769-45AF-A384-4AC5AE79B0B3" /* OnboardingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = "ONBOARD01-2345-6789-ABCD-EF0123456789" /* OnboardingManager.swift */; };
+		"WELCOME02-D769-45AF-A384-4AC5AE79B0B3" /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = "WELCOME01-2345-6789-ABCD-EF0123456789" /* WelcomeView.swift */; };
+		"TUTORIAL2-D769-45AF-A384-4AC5AE79B0B3" /* TutorialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = "TUTORIAL1-2345-6789-ABCD-EF0123456789" /* TutorialView.swift */; };
+		"ABOUTVIE2-D769-45AF-A384-4AC5AE79B0B3" /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = "ABOUTVIEW-2345-6789-ABCD-EF0123456789" /* AboutView.swift */; };
+		"APPDELEG9-D769-45AF-A384-4AC5AE79B0B3" /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = "APPDELEG8-2345-6789-ABCD-EF0123456789" /* AppDelegate.swift */; };
+		"SCENEDEL9-D769-45AF-A384-4AC5AE79B0B3" /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = "SCENEDEL8-2345-6789-ABCD-EF0123456789" /* SceneDelegate.swift */; };
+		"C0158683-7E6B-4DB4-8BAE-AFA8AFF3DDB8" /* ConfigurationProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = "5316EC8B-A7AF-4752-8B98-62E4F7720278" /* ConfigurationProfile.swift */; };
+		TE01234567890ABCDEF01001 /* NotaCalculadoraTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01001 /* NotaCalculadoraTests.swift */; };
+		TE01234567890ABCDEF01002 /* ConfigurationProfileTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01002 /* ConfigurationProfileTests.swift */; };
+		TE01234567890ABCDEF01003 /* ValidationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01003 /* ValidationTests.swift */; };
+		TE01234567890ABCDEF01004 /* ContentViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01004 /* ContentViewTests.swift */; };
+		TE01234567890ABCDEF01005 /* ScaleViewTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01005 /* ScaleViewTests.swift */; };
+		TE01234567890ABCDEF01006 /* TestUtilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01006 /* TestUtilities.swift */; };
+		TE01234567890ABCDEF01007 /* TestConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01007 /* TestConfiguration.swift */; };
+		TE01234567890ABCDEF01008 /* ProfileManagerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01008 /* ProfileManagerTests.swift */; };
+		TE01234567890ABCDEF01009 /* ModernUIComponentsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01009 /* ModernUIComponentsTests.swift */; };
+		TE01234567890ABCDEF01010 /* ProfileManagementViewsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = TF01234567890ABCDEF01010 /* ProfileManagementViewsTests.swift */; };
+		UE01234567890ABCDEF01001 /* EndToEndTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = UF01234567890ABCDEF01001 /* EndToEndTests.swift */; };
+		UE01234567890ABCDEF01002 /* AccessibilityTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = UF01234567890ABCDEF01002 /* AccessibilityTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		TC01234567890ABCDEF01001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8123456789ABCDEF01234567 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8123456789ABCDEF01234571;
+			remoteInfo = NotaLab;
+		};
+		UC01234567890ABCDEF01001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8123456789ABCDEF01234567 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8123456789ABCDEF01234571;
+			remoteInfo = NotaLab;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		"5316EC8B-A7AF-4752-8B98-62E4F7720278" /* ConfigurationProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationProfile.swift; sourceTree = "<group>"; };
+		551767A32E56746300A5C1E7 /* NotaLab.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NotaLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		551767A42E57785F00A5C1E7 /* ScaleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleView.swift; sourceTree = "<group>"; };
+		8123456789ABCDEF01234573 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8123456789ABCDEF01234574 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		8123456789ABCDEF01234575 /* LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		8123456789ABCDEF01234576 /* NotaLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotaLabApp.swift; sourceTree = "<group>"; };
+		8123456789ABCDEF01234577 /* NotaCalculadora.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotaCalculadora.swift; sourceTree = "<group>"; };
+		8123456789ABCDEF01234579 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		"A7C8A048-A7E0-4D5D-95C7-6FEEB1097410" /* ModernUIComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernUIComponents.swift; sourceTree = "<group>"; };
+		"AAC1F54C-7E4A-40B7-9353-C56315B4D086" /* ProfileManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManager.swift; sourceTree = "<group>"; };
+		"C85C4DA7-CE69-4222-9156-A258F0B5C4A6" /* ProfileManagementViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManagementViews.swift; sourceTree = "<group>"; };
+		"ONBOARD01-2345-6789-ABCD-EF0123456789" /* OnboardingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingManager.swift; sourceTree = "<group>"; };
+		"WELCOME01-2345-6789-ABCD-EF0123456789" /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		"TUTORIAL1-2345-6789-ABCD-EF0123456789" /* TutorialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TutorialView.swift; sourceTree = "<group>"; };
+		"ABOUTVIEW-2345-6789-ABCD-EF0123456789" /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		"APPDELEG8-2345-6789-ABCD-EF0123456789" /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		"SCENEDEL8-2345-6789-ABCD-EF0123456789" /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01001 /* NotaCalculadoraTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotaCalculadoraTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01002 /* ConfigurationProfileTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationProfileTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01003 /* ValidationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01004 /* ContentViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentViewTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01005 /* ScaleViewTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaleViewTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01006 /* TestUtilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestUtilities.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01007 /* TestConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestConfiguration.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01008 /* ProfileManagerTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManagerTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01009 /* ModernUIComponentsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModernUIComponentsTests.swift; sourceTree = "<group>"; };
+		TF01234567890ABCDEF01010 /* ProfileManagementViewsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileManagementViewsTests.swift; sourceTree = "<group>"; };
+		TT01234567890ABCDEF01001 /* NotaLabTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotaLabTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		TT01234567890ABCDEF01002 /* NotaLabUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NotaLabUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		UF01234567890ABCDEF01001 /* EndToEndTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndToEndTests.swift; sourceTree = "<group>"; };
+		UF01234567890ABCDEF01002 /* AccessibilityTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityTests.swift; sourceTree = "<group>"; };
+		UF01234567890ABCDEF01003 /* PerformanceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PerformanceTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8123456789ABCDEF0123457B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TF01234567890ABCDEF0123FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		UF01234567890ABCDEF0123FB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		8123456789ABCDEF01234569 = {
+			isa = PBXGroup;
+			children = (
+				APP123456789ABCDEF01234569 /* NotaLab */,
+				TG01234567890ABCDEF01001 /* NotaLabTests */,
+				UG01234567890ABCDEF01001 /* NotaLabUITests */,
+				8123456789ABCDEF01234570 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8123456789ABCDEF01234570 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				551767A32E56746300A5C1E7 /* NotaLab.app */,
+				TT01234567890ABCDEF01001 /* NotaLabTests.xctest */,
+				TT01234567890ABCDEF01002 /* NotaLabUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		APP123456789ABCDEF01234569 /* NotaLab */ = {
+			isa = PBXGroup;
+			children = (
+				551767A42E57785F00A5C1E7 /* ScaleView.swift */,
+				8123456789ABCDEF01234573 /* ContentView.swift */,
+				8123456789ABCDEF01234574 /* Info.plist */,
+				8123456789ABCDEF01234575 /* LaunchScreen.storyboard */,
+				8123456789ABCDEF01234576 /* NotaLabApp.swift */,
+				8123456789ABCDEF01234577 /* NotaCalculadora.swift */,
+				8123456789ABCDEF01234579 /* Assets.xcassets */,
+				"5316EC8B-A7AF-4752-8B98-62E4F7720278" /* ConfigurationProfile.swift */,
+				"AAC1F54C-7E4A-40B7-9353-C56315B4D086" /* ProfileManager.swift */,
+				"A7C8A048-A7E0-4D5D-95C7-6FEEB1097410" /* ModernUIComponents.swift */,
+				"C85C4DA7-CE69-4222-9156-A258F0B5C4A6" /* ProfileManagementViews.swift */,
+				"ONBOARD01-2345-6789-ABCD-EF0123456789" /* OnboardingManager.swift */,
+				"WELCOME01-2345-6789-ABCD-EF0123456789" /* WelcomeView.swift */,
+				"TUTORIAL1-2345-6789-ABCD-EF0123456789" /* TutorialView.swift */,
+				"ABOUTVIEW-2345-6789-ABCD-EF0123456789" /* AboutView.swift */,
+				"APPDELEG8-2345-6789-ABCD-EF0123456789" /* AppDelegate.swift */,
+				"SCENEDEL8-2345-6789-ABCD-EF0123456789" /* SceneDelegate.swift */,
+			);
+			name = NotaLab;
+			sourceTree = "<group>";
+		};
+		TG01234567890ABCDEF01001 /* NotaLabTests */ = {
+			isa = PBXGroup;
+			children = (
+				TG01234567890ABCDEF01010 /* UnitTests */,
+				TG01234567890ABCDEF01020 /* IntegrationTests */,
+				TG01234567890ABCDEF01030 /* TestUtilities */,
+				TF01234567890ABCDEF01007 /* TestConfiguration.swift */,
+			);
+			path = NotaLabTests;
+			sourceTree = "<group>";
+		};
+		TG01234567890ABCDEF01010 /* UnitTests */ = {
+			isa = PBXGroup;
+			children = (
+				TF01234567890ABCDEF01001 /* NotaCalculadoraTests.swift */,
+				TF01234567890ABCDEF01002 /* ConfigurationProfileTests.swift */,
+				TF01234567890ABCDEF01003 /* ValidationTests.swift */,
+				TF01234567890ABCDEF01008 /* ProfileManagerTests.swift */,
+				TF01234567890ABCDEF01009 /* ModernUIComponentsTests.swift */,
+			);
+			path = UnitTests;
+			sourceTree = "<group>";
+		};
+		TG01234567890ABCDEF01020 /* IntegrationTests */ = {
+			isa = PBXGroup;
+			children = (
+				TF01234567890ABCDEF01004 /* ContentViewTests.swift */,
+				TF01234567890ABCDEF01005 /* ScaleViewTests.swift */,
+				TF01234567890ABCDEF01010 /* ProfileManagementViewsTests.swift */,
+			);
+			path = IntegrationTests;
+			sourceTree = "<group>";
+		};
+		TG01234567890ABCDEF01030 /* TestUtilities */ = {
+			isa = PBXGroup;
+			children = (
+				TF01234567890ABCDEF01006 /* TestUtilities.swift */,
+			);
+			path = TestUtilities;
+			sourceTree = "<group>";
+		};
+		UG01234567890ABCDEF01001 /* NotaLabUITests */ = {
+			isa = PBXGroup;
+			children = (
+				UG01234567890ABCDEF01010 /* UITests */,
+			);
+			path = NotaLabUITests;
+			sourceTree = "<group>";
+		};
+		UG01234567890ABCDEF01010 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				UF01234567890ABCDEF01001 /* EndToEndTests.swift */,
+				UF01234567890ABCDEF01002 /* AccessibilityTests.swift */,
+				UF01234567890ABCDEF01003 /* PerformanceTests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8123456789ABCDEF01234571 /* NotaLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8123456789ABCDEF01234568 /* Build configuration list for PBXNativeTarget "NotaLab" */;
+			buildPhases = (
+				8123456789ABCDEF0123457A /* Sources */,
+				8123456789ABCDEF0123457B /* Frameworks */,
+				8123456789ABCDEF0123457C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NotaLab;
+			productName = NotaLab;
+			productReference = 551767A32E56746300A5C1E7 /* NotaLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+		TT01234567890ABCDEF01010 /* NotaLabTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = TT01234567890ABCDEF01068 /* Build configuration list for PBXNativeTarget "NotaLabTests" */;
+			buildPhases = (
+				TT01234567890ABCDEF0123TA /* Sources */,
+				TF01234567890ABCDEF0123FB /* Frameworks */,
+				TT01234567890ABCDEF0123TC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				TD01234567890ABCDEF01001 /* PBXTargetDependency */,
+			);
+			name = NotaLabTests;
+			productName = NotaLabTests;
+			productReference = TT01234567890ABCDEF01001 /* NotaLabTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		UU01234567890ABCDEF01010 /* NotaLabUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = UU01234567890ABCDEF01068 /* Build configuration list for PBXNativeTarget "NotaLabUITests" */;
+			buildPhases = (
+				UU01234567890ABCDEF0123TA /* Sources */,
+				UF01234567890ABCDEF0123FB /* Frameworks */,
+				UU01234567890ABCDEF0123TC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				UD01234567890ABCDEF01001 /* PBXTargetDependency */,
+			);
+			name = NotaLabUITests;
+			productName = NotaLabUITests;
+			productReference = TT01234567890ABCDEF01002 /* NotaLabUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8123456789ABCDEF01234567 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1640;
+				ORGANIZATIONNAME = "Your Organization";
+				TargetAttributes = {
+					8123456789ABCDEF01234571 = {
+						CreatedOnToolsVersion = 16.4.0;
+						DevelopmentTeam = CED7KEV553;
+					};
+					TT01234567890ABCDEF01010 = {
+						CreatedOnToolsVersion = 16.4.0;
+						DevelopmentTeam = E84TM9SK96;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8123456789ABCDEF01234571;
+					};
+					UU01234567890ABCDEF01010 = {
+						CreatedOnToolsVersion = 16.4.0;
+						DevelopmentTeam = CED7KEV553;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 8123456789ABCDEF01234571;
+					};
+				};
+			};
+			buildConfigurationList = 8123456789ABCDEF01234568 /* Build configuration list for PBXNativeTarget "NotaLab" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8123456789ABCDEF01234569;
+			productRefGroup = 8123456789ABCDEF01234570 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8123456789ABCDEF01234571 /* NotaLab */,
+				TT01234567890ABCDEF01010 /* NotaLabTests */,
+				UU01234567890ABCDEF01010 /* NotaLabUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8123456789ABCDEF0123457C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8123456789ABCDEF01234583 /* LaunchScreen.storyboard in Resources */,
+				8123456789ABCDEF01234584 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TT01234567890ABCDEF0123TC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		UU01234567890ABCDEF0123TC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8123456789ABCDEF0123457A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+				files = (
+					8123456789ABCDEF0123457E /* ContentView.swift in Sources */,
+					551767A52E57785F00A5C1E7 /* ScaleView.swift in Sources */,
+					8123456789ABCDEF0123457F /* NotaLabApp.swift in Sources */,
+					8123456789ABCDEF01234580 /* NotaCalculadora.swift in Sources */,
+					"C0158683-7E6B-4DB4-8BAE-AFA8AFF3DDB8" /* ConfigurationProfile.swift in Sources */,
+					"ADC22FF0-6536-40E8-B44F-AF45A2E926EA" /* ProfileManager.swift in Sources */,
+					"9F4A2240-7DA0-4690-B1EF-40D274169FCF" /* ModernUIComponents.swift in Sources */,
+					"B8A285F0-D769-45AF-A384-4AC5AE79B0B3" /* ProfileManagementViews.swift in Sources */,
+					"ONBOARD02-D769-45AF-A384-4AC5AE79B0B3" /* OnboardingManager.swift in Sources */,
+					"WELCOME02-D769-45AF-A384-4AC5AE79B0B3" /* WelcomeView.swift in Sources */,
+					"TUTORIAL2-D769-45AF-A384-4AC5AE79B0B3" /* TutorialView.swift in Sources */,
+					"ABOUTVIE2-D769-45AF-A384-4AC5AE79B0B3" /* AboutView.swift in Sources */,
+					"APPDELEG9-D769-45AF-A384-4AC5AE79B0B3" /* AppDelegate.swift in Sources */,
+					"SCENEDEL9-D769-45AF-A384-4AC5AE79B0B3" /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		TT01234567890ABCDEF0123TA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				TE01234567890ABCDEF01001 /* NotaCalculadoraTests.swift in Sources */,
+				TE01234567890ABCDEF01002 /* ConfigurationProfileTests.swift in Sources */,
+				TE01234567890ABCDEF01003 /* ValidationTests.swift in Sources */,
+				TE01234567890ABCDEF01004 /* ContentViewTests.swift in Sources */,
+				TE01234567890ABCDEF01005 /* ScaleViewTests.swift in Sources */,
+				TE01234567890ABCDEF01006 /* TestUtilities.swift in Sources */,
+				TE01234567890ABCDEF01007 /* TestConfiguration.swift in Sources */,
+				TE01234567890ABCDEF01008 /* ProfileManagerTests.swift in Sources */,
+				TE01234567890ABCDEF01009 /* ModernUIComponentsTests.swift in Sources */,
+				TE01234567890ABCDEF01010 /* ProfileManagementViewsTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		UU01234567890ABCDEF0123TA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				UE01234567890ABCDEF01001 /* EndToEndTests.swift in Sources */,
+				UE01234567890ABCDEF01002 /* AccessibilityTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		TD01234567890ABCDEF01001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8123456789ABCDEF01234571 /* NotaLab */;
+			targetProxy = TC01234567890ABCDEF01001 /* PBXContainerItemProxy */;
+		};
+		UD01234567890ABCDEF01001 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8123456789ABCDEF01234571 /* NotaLab */;
+			targetProxy = UC01234567890ABCDEF01001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8123456789ABCDEF0123456A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_EXPLICIT_ASSERTIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES;
+				CLANG_WARN_UNRECOGNIZED_OBJC_AT_FLAGS = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dSYM";
+				DEVELOPMENT_TEAM = CED7KEV553;
+				ENABLE_STRICT_OBJC_MSG_SEND_CHECKS = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_ALLOCATION = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_THUMB_SUPPORT = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.app2024;
+				PRODUCT_NAME = NotaLab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_COMPILATION_MODE = Incremental;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		8123456789ABCDEF0123456B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_EXPLICIT_ASSERTIONS = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES;
+				CLANG_WARN_UNRECOGNIZED_OBJC_AT_FLAGS = YES;
+				COPY_PHASE_STRIP = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dSYM";
+				DEVELOPMENT_TEAM = CED7KEV553;
+				ENABLE_STRICT_OBJC_MSG_SEND_CHECKS = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_ALLOCATION = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "$(inherited)";
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_THUMB_SUPPORT = YES;
+				GCC_VERSION = com.apple.compilers.llvm.clang.1_0;
+				INFOPLIST_FILE = Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.app2024;
+				PRODUCT_NAME = NotaLab;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphonesimulator iphoneos";
+				SWIFT_COMPILATION_MODE = Incremental;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		TT01234567890ABCDEF0106A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = E84TM9SK96;
+				INFOPLIST_FILE = NotaLabTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.tests2024;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotaLab.app/NotaLab";
+			};
+			name = Debug;
+		};
+		TT01234567890ABCDEF0106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = E84TM9SK96;
+				INFOPLIST_FILE = NotaLabTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.tests2024;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NotaLab.app/NotaLab";
+			};
+			name = Release;
+		};
+		UU01234567890ABCDEF0106A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NotaLabUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.uitests2024;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NotaLab;
+				USES_XCTRUNNER = YES;
+			};
+			name = Debug;
+		};
+		UU01234567890ABCDEF0106B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = NotaLabUITests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = com.felipe.notalab.uitests2024;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = NotaLab;
+				USES_XCTRUNNER = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8123456789ABCDEF01234568 /* Build configuration list for PBXNativeTarget "NotaLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8123456789ABCDEF0123456A /* Debug */,
+				8123456789ABCDEF0123456B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		TT01234567890ABCDEF01068 /* Build configuration list for PBXNativeTarget "NotaLabTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				TT01234567890ABCDEF0106A /* Debug */,
+				TT01234567890ABCDEF0106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		UU01234567890ABCDEF01068 /* Build configuration list for PBXNativeTarget "NotaLabUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				UU01234567890ABCDEF0106A /* Debug */,
+				UU01234567890ABCDEF0106B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8123456789ABCDEF01234567 /* Project object */;
+}

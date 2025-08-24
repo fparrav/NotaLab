@@ -1,0 +1,172 @@
+# Xcode
+#
+# gitignore templates for Xcode projects
+# https://github.com/github/gitignore/blob/main/AppleXcode.gitignore
+
+# The following patterns are for Xcode 15.0 and later
+*.xccheckout
+*.xcworkspacedata
+*.xccolortheme
+*.xcscheme
+*.xcodeproj/xcuserdata
+*.xcodeproj/project.xcworkspace/xcuserdata
+*.xcodeproj/project.xcworkspace/xcuserdata/felipe.xcuserdatad/UserInterfaceState.xcuserstate
+*.xcodeproj/project.xcworkspace/xcuserdata/felipe.xcuserdatad/
+
+# Build generated
+build/
+DerivedData/
+
+# Various Xcode temporary files
+*.swp
+*.swo
+*.DS_Store
+
+# Git ignore for Swift projects and Xcode
+.DS_Store
+.swiftpm/
+.swift-version
+
+# App Store Connect API Key
+*.p8
+
+# CocoaPods
+#
+# We recommend against adding the Podfile to your .gitignore.
+# However, you can comment the following line if you want to avoid adding
+# the Podfile to your .gitignore.
+Podfile
+
+# Carthage
+#
+# Add this line if you want to avoid adding the Carthage dependencies to your .gitignore.
+# Carthage/Checkouts/
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding the Swift Package Manager dependencies to your .gitignore.
+# .build/
+
+# Local builds
+#
+# Add this line if you want to avoid adding local build artifacts to your .gitignore.
+# *.app
+# *.ipa
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# .build/
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# .swiftpm/
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package.resolved
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.9.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-6.0.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.8.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.7.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.6.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.5.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.4.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.3.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.2.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.1.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-5.0.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-4.2.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-4.1.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-4.0.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-3.1.swift
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid adding Swift Package Manager build artifacts to your .gitignore.
+# Package@swift-3.0-
+
+# CLAUDE.md file
+CLAUDE.md
+
+# Memory bank directory
+memory-bank/
+memory-bank/*
+
+# QWEN.md
+QWEN.md
+
+.qoder/
+.qoder/*
+
+.qwen/
+
+.vscode/
+.github/copilot-instructions.md

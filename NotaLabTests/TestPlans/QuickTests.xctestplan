@@ -1,0 +1,45 @@
+{
+  "configurations" : [
+    {
+      "id" : "D0I1H2G9-E8F7-7D6E-CH1I-0G9F8E7D6H5I",
+      "name" : "Quick Tests Configuration",
+      "options" : {
+        "maximumTestExecutionTimeAllowance" : 60,
+        "testTimeoutsEnabled" : true,
+        "testExecutionOrdering" : "alphabetical"
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : false,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:NotaLab.xcodeproj",
+      "identifier" : "NotaLab",
+      "name" : "NotaLab"
+    },
+    "testTimeoutsEnabled" : true,
+    "maximumTestExecutionTimeAllowance" : 30
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:NotaLab.xcodeproj",
+        "identifier" : "NotaLabTests",
+        "name" : "NotaLabTests"
+      },
+      "selectedTests" : [
+        "NotaCalculadoraTests/testCalcularNotaBasico()",
+        "NotaCalculadoraTests/testCalcularNotaAprobacionMinima()",
+        "NotaCalculadoraTests/testCalcularNotaPuntajeMaximo()",
+        "NotaCalculadoraTests/testCalcularNotaPuntajeMinimo()",
+        "NotaCalculadoraTests/testRedondeoMetodoChileno()",
+        "ConfigurationProfileTests/testCreacionPerfilValido()",
+        "ConfigurationProfileTests/testValidacionPerfilInvalido()",
+        "ValidationTests/testValidacionPuntajeMaximo()",
+        "ValidationTests/testValidacionPorcentajeExigencia()",
+        "ValidationTests/testValidacionRangoNotas()"
+      ]
+    }
+  ],
+  "version" : 1
+}

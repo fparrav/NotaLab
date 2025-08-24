@@ -1,0 +1,49 @@
+{
+  "configurations" : [
+    {
+      "id" : "C9H0G1F8-D7E6-6C5D-BG0H-9F8E7D6C5G4H",
+      "name" : "Full Test Suite Configuration",
+      "options" : {
+        "maximumTestExecutionTimeAllowance" : 900,
+        "testTimeoutsEnabled" : true,
+        "testRepetitionMode" : "none"
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "codeCoverage" : {
+      "targets" : [
+        {
+          "containerPath" : "container:NotaLab.xcodeproj",
+          "identifier" : "NotaLab",
+          "name" : "NotaLab"
+        }
+      ]
+    },
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:NotaLab.xcodeproj",
+      "identifier" : "NotaLab",
+      "name" : "NotaLab"
+    },
+    "testTimeoutsEnabled" : true,
+    "maximumTestExecutionTimeAllowance" : 600,
+    "testExecutionOrdering" : "random"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:NotaLab.xcodeproj",
+        "identifier" : "NotaLabTests",
+        "name" : "NotaLabTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:NotaLab.xcodeproj",
+        "identifier" : "NotaLabUITests",
+        "name" : "NotaLabUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
